@@ -1,17 +1,54 @@
-body {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 100vh;
-    font-size: 40px;
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.header h1 {
+  color: #edc84b;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.pizza-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 30px;
+}
+
+.pizza-card {
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;
+  padding: 20px;
+  background: white;
+  border-bottom: 1px solid #eee;
 }
 
 
-.momo-bg {
-    background-color: #ffcc00;
-    color: #333333;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    margin: 10px;
+.pizza-card.sold-out {
+  color: #888;
+  filter: grayscale(1);
+}
+
+.pizza-info h3 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+.pizza-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.pizza-info p {
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.pizza-info span {
+  font-weight: bold;
 }
